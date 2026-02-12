@@ -1,0 +1,15 @@
+# .gitignore
+
+# Mac OS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Code editor
+.vscode
+.idea
+
+# Node / JS
+node_modules
+npm-debug.log
